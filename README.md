@@ -14,7 +14,7 @@ A desktop hotel management system developed as a collaborative university projec
 
 Developed collaboratively as a university project at Imam Abdulrahman Bin Faisal University.
 
-- Joory Ali Aldossary
+- Joory Aldossary
 - Abrar Alkhalifah
 - Ameera Alrashdi
 - Fatima Alzayer
